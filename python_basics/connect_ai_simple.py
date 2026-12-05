@@ -1,6 +1,9 @@
 from dotenv import load_dotenv
 from openai import OpenAI
 
+# STEP 0: ASK FOR USER QUERY
+human_query = input("Enter your query: ")
+
 # STEP 1: LOAD THE .ENV FILE
 load_dotenv()
 
@@ -9,6 +12,6 @@ client = OpenAI()
 # IMPORTANT: OPENAI AUTOMATICALLY READS THE OPENAI_API_KEY ENV VARIABLE
 response = client.responses.create(
     model="gpt-6.1-sol",
-    input="what is the capital of India?"
+    input=human_query
 )
 print(response.output_text)

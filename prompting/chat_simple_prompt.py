@@ -1,9 +1,9 @@
 from dotenv import load_dotenv
 from openai import OpenAI
 
-# STEP 0: ASK FOR USER QUERY
+# STEP 0: READ SYSTEM PROMPT & ASK FOR USER QUERY
 f = open("simple_prompt.txt","r")
-system_instructions = f.read()
+system_prompt = f.read()
 f.close()
 
 human_query = input("Enter your query: ")
@@ -16,7 +16,7 @@ client = OpenAI()
 # IMPORTANT: OPENAI AUTOMATICALLY READS THE OPENAI_API_KEY ENV VARIABLE
 response = client.responses.create(
     model="gpt-6.1-sol",
-    instructions=system_instructions,
+    instructions=system_prompt,
     input=human_query
 )
 print(response.output_text)

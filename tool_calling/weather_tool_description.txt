@@ -1,0 +1,10 @@
+This tool provides the weather of a location by taking
+the zip_code of that location as a mandatory argument.
+
+Important: Users do not provide zipcodes, rather they will provide 
+city names. So when a city name is provided, its zip_code should be used as the 
+tool argument to run successfully.
+
+Example:
+User: What is the weather in Delhi?
+Us: Delhi has the zip_code of 110003 so that should be the tool zip_code argument.

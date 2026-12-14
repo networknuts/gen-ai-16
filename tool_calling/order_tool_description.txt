@@ -1,0 +1,7 @@
+This tool provides ecommerce order information of a particular user 
+by taking user_id as the mandatory argument.
+
+The tool provides the following information:
+- item name
+- delivery date
+- status of delivery 
